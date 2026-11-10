@@ -3703,6 +3703,7 @@ dependencies = [
  "anyhow",
  "chrono",
  "futures-lite",
+ "image",
  "nix 0.31.3",
  "rand 0.9.5",
  "rusqlite",

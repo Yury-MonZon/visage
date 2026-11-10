@@ -34,6 +34,7 @@ chrono = { workspace = true }
 aes-gcm = { workspace = true }
 rand = { workspace = true }
 nix = { workspace = true, features = ["user"] }
+image = { workspace = true }
 
 [dev-dependencies]
 # A peer-to-peer D-Bus connection stands in for a bus without iio-sensor-proxy
